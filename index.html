@@ -1,14 +1,59 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html>
 <head>
-<meta charset="UTF-8">
-<title>Giovane Schutz Henrique</title>
+    <title>Giovane Schutz Henrique</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f4ff;
+        }
+        h1 {
+            color: #0057b8;
+        }
+        button {
+            background-color: #0057b8;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #003d80;
+        }
+    </style>
 </head>
 <body>
-<h1>Giovane Schutz Henrique</h1>
-<p>Estudante de Análise e Desenvolvimento de Sistemas na UniRitter.</p>
-<p>Moro em Porto Alegre, RS.</p>
-<p>Busco um estágio remoto em TI.</p>
-<p>Meu GitHub: giovaneschutzhenrique1903-source</p>
+    <h1>Giovane Schutz Henrique</h1>
+    <p>Estudante de Análise e Desenvolvimento de Sistemas — UniRitter</p>
+    <p>Porto Alegre — Rio Grande do Sul</p>
+    <p>Busco estágio remoto ou vaga júnior em TI</p>
+    <p>E-mail: <a href="mailto:1903giovaneschutzhenrique@gmail.com">1903giovaneschutzhenrique@gmail.com</a></p>
+    <button onclick="copiarEmail()">Copiar e-mail</button>
+    <p>WhatsApp: <a href="https://wa.me/5551980654195">+55 51 98065-4195</a></p>
+
+    <h2>O que eu sei fazer</h2>
+    <ul>
+        <li>HTML, CSS e JavaScript — em aprendizado</li>
+        <li>Figma e UI/UX</li>
+        <li>GitHub</li>
+        <li>Atendimento e suporte</li>
+    </ul>
+
+    <h2>Meus projetos</h2>
+    <ul>
+        <li><a href="https://muse.ai/s/lista-de-tarefas-xrxe6x0pxrxw64xen/rEaly7v7pGmo8gGtTiiNlzPj3c4iI5bDYpP8diFZ5og">Lista de tarefas</a></li>
+        <li><a href="https://giovaneschutzhenrique1903-source.github.io/trilhas/">Site Trilha</a></li>
+        <li><a href="https://github.com/giovaneschutzhenrique1903-source">Meu GitHub</a></li>
+        <li><a href="https://muse.ai/s/jogo-de-carro-xqxr6x0xacxgrxxxvo/J0B02AxmriUHYJH4XQu5Rc2QaZWEgwmO0_7MRuLZptw">Schutz Velocidade 3D, jogo de carro</a></li>
+    </ul>
+
+    <script>
+        function copiarEmail() {
+            navigator.clipboard.writeText("1903giovaneschutzhenrique@gmail.com");
+            alert("E-mail copiado!");
+        }
+    </script>
 </body>
 </html>
